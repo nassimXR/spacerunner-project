@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=3 uid="uid://c1vcset5nv3l5"]
+
+[ext_resource type="Script" uid="uid://brug2rtsle7yj" path="res://Script/space_background.gd" id="1_0nvlj"]
+[ext_resource type="Texture2D" uid="uid://dnwfc3d63toif" path="res://Assets/bg/n1-bottom@3x.png" id="1_7r7d7"]
+[ext_resource type="Texture2D" uid="uid://osr2uxu12dhs" path="res://Assets/bg/spr_stars01.png" id="2_0nvlj"]
+[ext_resource type="Texture2D" uid="uid://bar54deqagcvq" path="res://Assets/bg/spr_stars02.png" id="3_n3rij"]
+
+[node name="SpaceBackground" type="ParallaxBackground"]
+script = ExtResource("1_0nvlj")
+
+[node name="SpaceLayer" type="ParallaxLayer" parent="."]
+
+[node name="Space" type="TextureRect" parent="SpaceLayer"]
+offset_right = 1918.0
+offset_bottom = 1083.0
+texture = ExtResource("1_7r7d7")
+expand_mode = 3
+stretch_mode = 6
+
+[node name="StarsLayer" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(0, 1080)
+
+[node name="Stars" type="TextureRect" parent="StarsLayer"]
+offset_right = 1924.0
+offset_bottom = 1084.0
+texture = ExtResource("2_0nvlj")
+expand_mode = 3
+stretch_mode = 1
+
+[node name="nearLayer" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(0, 1080)
+
+[node name="NearStars" type="TextureRect" parent="nearLayer"]
+offset_right = 1924.0
+offset_bottom = 1083.0
+texture = ExtResource("3_n3rij")
+expand_mode = 3
+stretch_mode = 1

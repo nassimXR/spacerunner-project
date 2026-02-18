@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="_MoveVar" load_steps=2 format=3 uid="uid://do1y5kcfblxht"]
+
+[ext_resource type="Script" uid="uid://wocr2x7nn84k" path="res://Script/move_var.gd" id="1_vrck5"]
+
+[resource]
+script = ExtResource("1_vrck5")
+speed = 200
+metadata/_custom_type_script = "uid://wocr2x7nn84k"

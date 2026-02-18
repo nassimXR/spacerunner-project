@@ -1,0 +1,165 @@
+[gd_scene load_steps=32 format=3 uid="uid://t3a85fdvbv6y"]
+
+[ext_resource type="PackedScene" uid="uid://bixy8biwfjm0f" path="res://Scenes/enemies/enemy.tscn" id="1_pqptk"]
+[ext_resource type="Texture2D" uid="uid://b6tn0v6wvvekf" path="res://Assets/enemies_sp/t1/shuttlenoweps.png" id="2_0x2o8"]
+[ext_resource type="Texture2D" uid="uid://bbj0bamshrml5" path="res://Assets/flame/Fireball_Effect_01.png" id="3_qxch1"]
+[ext_resource type="Texture2D" uid="uid://d2uujvhv5vn66" path="res://Assets/flame/Fireball_Effect_02.png" id="4_22bgk"]
+[ext_resource type="Texture2D" uid="uid://cf4b7mho82j05" path="res://Assets/flame/Fireball_Effect_03.png" id="5_l6kmk"]
+[ext_resource type="Texture2D" uid="uid://b3g46iiwl10kd" path="res://Assets/flame/Fireball_Effect_04.png" id="6_jmqi8"]
+[ext_resource type="Texture2D" uid="uid://dhjstdokeumo2" path="res://Assets/flame/Fireball_Effect_05.png" id="7_5u32r"]
+[ext_resource type="Texture2D" uid="uid://c7o2emdx0hg7j" path="res://Assets/flame/Fireball_Effect_06.png" id="8_pjayl"]
+[ext_resource type="Texture2D" uid="uid://bphcokfon5k0h" path="res://Assets/flame/Fireball_Effect_07.png" id="9_265eu"]
+[ext_resource type="Texture2D" uid="uid://bvlq18qrutea4" path="res://Assets/flame/Fireball_Effect_08.png" id="10_vh2ec"]
+[ext_resource type="Texture2D" uid="uid://fe3gp3txt427" path="res://Assets/flame/Fireball_Effect_09.png" id="11_skcaa"]
+[ext_resource type="Texture2D" uid="uid://bxcalgwkxpk1v" path="res://Assets/flame/Fireball_Effect_10.png" id="12_nq418"]
+[ext_resource type="Texture2D" uid="uid://bll6xtl1sp2bv" path="res://Assets/flame/Fireball_Effect_11.png" id="13_q44ac"]
+[ext_resource type="Texture2D" uid="uid://durc535w0d871" path="res://Assets/flame/Fireball_Effect_12.png" id="14_bk5n6"]
+[ext_resource type="Texture2D" uid="uid://dwh1t61oqkds7" path="res://Assets/flame/Fireball_Effect_13.png" id="15_sahcl"]
+[ext_resource type="Texture2D" uid="uid://bxoybga4mldyy" path="res://Assets/flame/Fireball_Effect_14.png" id="16_y3lqy"]
+[ext_resource type="Texture2D" uid="uid://b7uanyx3ex3lh" path="res://Assets/flame/Fireball_Effect_15.png" id="17_w8b1d"]
+[ext_resource type="Texture2D" uid="uid://swh0x0k87mab" path="res://Assets/flame/Fireball_Effect_16.png" id="18_td0nw"]
+[ext_resource type="Texture2D" uid="uid://c0isffh0ks56y" path="res://Assets/flame/Fireball_Effect_17.png" id="19_grgnl"]
+[ext_resource type="Texture2D" uid="uid://b7l7msbimp1s6" path="res://Assets/flame/Fireball_Effect_18.png" id="20_3svtx"]
+[ext_resource type="Texture2D" uid="uid://bt64strjqlbw2" path="res://Assets/flame/Fireball_Effect_19.png" id="21_uifko"]
+[ext_resource type="Texture2D" uid="uid://biqc7df1j3jpl" path="res://Assets/flame/Fireball_Effect_20.png" id="22_811xn"]
+[ext_resource type="Texture2D" uid="uid://bfqdfdqnap8t7" path="res://Assets/flame/Fireball_Effect_21.png" id="23_bfxos"]
+[ext_resource type="Texture2D" uid="uid://bnn0vjjsjrwiu" path="res://Assets/flame/Fireball_Effect_22.png" id="24_l86pb"]
+[ext_resource type="Texture2D" uid="uid://dxkjclvnkbd74" path="res://Assets/flame/Fireball_Effect_23.png" id="25_5rr4b"]
+[ext_resource type="Texture2D" uid="uid://0x2p8jcte8pq" path="res://Assets/flame/Fireball_Effect_24.png" id="26_on4pt"]
+[ext_resource type="Texture2D" uid="uid://d2wvuownqkiso" path="res://Assets/flame/Fireball_Effect_25.png" id="27_i0stg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gv0kk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0x2o8")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d8rt2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qxch1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_22bgk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_l6kmk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jmqi8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5u32r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pjayl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_265eu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vh2ec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_skcaa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_nq418")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_q44ac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bk5n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_sahcl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_y3lqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_w8b1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_td0nw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_grgnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_3svtx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_uifko")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_811xn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_bfxos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_l86pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_5rr4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_on4pt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_i0stg")
+}],
+"loop": true,
+"name": &"default",
+"speed": 24.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qxch1"]
+radius = 33.0
+height = 148.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_22bgk"]
+height = 126.0
+
+[node name="Enemy" instance=ExtResource("1_pqptk")]
+
+[node name="AnimatedSprite2D" parent="." index="0"]
+rotation = 1.5708
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_gv0kk")
+
+[node name="_Move" parent="." index="1" node_paths=PackedStringArray("actor")]
+actor = NodePath("..")
+
+[node name="RocketSprite2D" type="AnimatedSprite2D" parent="." index="2"]
+position = Vector2(4, -107)
+rotation = 1.5708
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_d8rt2")
+autoplay = "default"
+speed_scale = 5.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="_Hurtbox_Sript" index="0"]
+position = Vector2(0, -3)
+scale = Vector2(1.08, 1)
+shape = SubResource("CapsuleShape2D_qxch1")
+debug_color = Color(0.228775, 0.429216, 0.176299, 0.42)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="_Hitbox_Script" index="0"]
+scale = Vector2(2.6, 1.04)
+shape = SubResource("CapsuleShape2D_22bgk")
+debug_color = Color(0.893966, 0.0101759, 0.303278, 0.42)
+
+[node name="_Stats_Script" parent="." index="5"]
+health = 3
+
+[node name="_Shake_Script" parent="." index="7" node_paths=PackedStringArray("node")]
+node = NodePath("..")

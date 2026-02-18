@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bio67ucd2c5sq"]
+
+[ext_resource type="PackedScene" uid="uid://yut3yhffe5s3" path="res://Scenes/Player/player_ship.tscn" id="1_80nbo"]
+[ext_resource type="PackedScene" uid="uid://c1vcset5nv3l5" path="res://Scenes/bg_s/space_background.tscn" id="2_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://t3a85fdvbv6y" path="res://Scenes/enemies/enemy_t1.tscn" id="3_feb5d"]
+
+[node name="Game" type="Node2D"]
+
+[node name="PlayerShip" parent="." instance=ExtResource("1_80nbo")]
+position = Vector2(960, 944)
+
+[node name="SpaceBackground" parent="." instance=ExtResource("2_e2o6t")]
+
+[node name="Enemy" parent="." instance=ExtResource("3_feb5d")]
+position = Vector2(979, 411)
+
+[node name="Enemy2" parent="." instance=ExtResource("3_feb5d")]
+position = Vector2(1236, 571)

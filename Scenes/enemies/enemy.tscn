@@ -1,0 +1,57 @@
+[gd_scene load_steps=11 format=3 uid="uid://bixy8biwfjm0f"]
+
+[ext_resource type="Script" uid="uid://py18vmud4a2c" path="res://Script/enemy.gd" id="1_notgg"]
+[ext_resource type="Script" uid="uid://dad1nwqisgwpk" path="res://Script/move_script.gd" id="2_cpjt6"]
+[ext_resource type="Script" uid="uid://cqdy1lb6ox87f" path="res://Script/hurt_box_script.gd" id="3_we58l"]
+[ext_resource type="Script" uid="uid://c1sefqgtbpobt" path="res://Script/hit_box_script.gd" id="4_slefu"]
+[ext_resource type="Script" uid="uid://cf2tv8m4td4s4" path="res://Script/stats_script.gd" id="5_slefu"]
+[ext_resource type="Script" uid="uid://bgc62bkr4ak4" path="res://Script/hurt_script.gd" id="6_5d1s0"]
+[ext_resource type="Script" uid="uid://rb4k2roa3vky" path="res://Script/shake_script.gd" id="7_hyw8s"]
+[ext_resource type="Script" uid="uid://d1arnjkv3ej5e" path="res://Script/Spawner_script.gd" id="8_ulvqc"]
+[ext_resource type="PackedScene" uid="uid://bf3qjpqh8qncu" path="res://Scenes/effects/explosion_effect.tscn" id="9_psabu"]
+[ext_resource type="Script" path="res://Script/Destroy_script.gd" id="10_psabu"]
+
+[node name="Enemy" type="Node2D"]
+script = ExtResource("1_notgg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="_Move" type="Node" parent="."]
+script = ExtResource("2_cpjt6")
+metadata/_custom_type_script = "uid://dad1nwqisgwpk"
+
+[node name="_Hurtbox_Sript" type="Area2D" parent="."]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_we58l")
+metadata/_custom_type_script = "uid://cqdy1lb6ox87f"
+
+[node name="_Hitbox_Script" type="Area2D" parent="."]
+collision_layer = 0
+script = ExtResource("4_slefu")
+metadata/_custom_type_script = "uid://c1sefqgtbpobt"
+
+[node name="_Stats_Script" type="Node" parent="."]
+script = ExtResource("5_slefu")
+metadata/_custom_type_script = "uid://cf2tv8m4td4s4"
+
+[node name="_Hurt_Script" type="Node" parent="." node_paths=PackedStringArray("hurtbox_script", "stats_script")]
+script = ExtResource("6_5d1s0")
+hurtbox_script = NodePath("../_Hurtbox_Sript")
+stats_script = NodePath("../_Stats_Script")
+metadata/_custom_type_script = "uid://bgc62bkr4ak4"
+
+[node name="_Shake_Script" type="Node" parent="."]
+script = ExtResource("7_hyw8s")
+metadata/_custom_type_script = "uid://rb4k2roa3vky"
+
+[node name="_Spawner" type="Node2D" parent="."]
+script = ExtResource("8_ulvqc")
+scene = ExtResource("9_psabu")
+metadata/_custom_type_script = "uid://d1arnjkv3ej5e"
+
+[node name="_Destroy_script" type="Node" parent="." node_paths=PackedStringArray("actor", "_stats_script", "_destroy_effect_spawner")]
+script = ExtResource("10_psabu")
+actor = NodePath("..")
+_stats_script = NodePath("../_Stats_Script")
+_destroy_effect_spawner = NodePath("../_Spawner")

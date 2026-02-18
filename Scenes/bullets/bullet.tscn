@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3 uid="uid://ct6mtfj5iwvop"]
+
+[ext_resource type="Script" uid="uid://cdw0271nswumb" path="res://Script/bullet.gd" id="1_sc5nk"]
+[ext_resource type="Texture2D" uid="uid://b1luunvptsdgj" path="res://Assets/bullet_spr/spr_bullet_strip.png" id="1_vwfc7"]
+[ext_resource type="Script" uid="uid://dad1nwqisgwpk" path="res://Script/move_script.gd" id="2_sc5nk"]
+[ext_resource type="Script" uid="uid://c1sefqgtbpobt" path="res://Script/hit_box_script.gd" id="4_uuib0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d4p62"]
+radius = 26.9258
+
+[node name="bullet" type="Node2D"]
+script = ExtResource("1_sc5nk")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+rotation = -1.5708
+scale = Vector2(2, 2)
+texture = ExtResource("1_vwfc7")
+hframes = 3
+
+[node name="_Move" type="Node" parent="." node_paths=PackedStringArray("actor")]
+script = ExtResource("2_sc5nk")
+actor = NodePath("..")
+speed = Vector2(0, -120)
+metadata/_custom_type_script = "uid://dad1nwqisgwpk"
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+position = Vector2(0.5, -0.5)
+scale = Vector2(2.95, 2.95)
+
+[node name="_Hitbox_Script" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("4_uuib0")
+metadata/_custom_type_script = "uid://c1sefqgtbpobt"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="_Hitbox_Script"]
+shape = SubResource("CircleShape2D_d4p62")

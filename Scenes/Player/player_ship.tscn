@@ -1,0 +1,259 @@
+[gd_scene load_steps=43 format=3 uid="uid://yut3yhffe5s3"]
+
+[ext_resource type="Script" uid="uid://dnuqqpfcayc7o" path="res://Script/player_ship_script.gd" id="1_4xchv"]
+[ext_resource type="Texture2D" uid="uid://lrkrd0wh6i4k" path="res://Assets/blueships1.png" id="1_5m38m"]
+[ext_resource type="Script" uid="uid://cf2tv8m4td4s4" path="res://Script/stats_script.gd" id="2_3gu6h"]
+[ext_resource type="Texture2D" uid="uid://cusaqu0ppiwiu" path="res://Assets/blueships_left.png" id="2_rnbsd"]
+[ext_resource type="Texture2D" uid="uid://c0t08twxh6b4a" path="res://Assets/blueships_right.png" id="3_pxp2s"]
+[ext_resource type="Script" uid="uid://dad1nwqisgwpk" path="res://Script/move_script.gd" id="4_rnbsd"]
+[ext_resource type="Script" uid="uid://bbfd481d6oimr" path="res://Script/move_input_script.gd" id="5_pxp2s"]
+[ext_resource type="Resource" uid="uid://do1y5kcfblxht" path="res://Scenes/Player/tres/player_move_var.tres" id="6_1t58v"]
+[ext_resource type="Script" uid="uid://dg8mdqa1pnnvg" path="res://Script/position_clamp_script.gd" id="7_5kl30"]
+[ext_resource type="Script" uid="uid://d1arnjkv3ej5e" path="res://Script/Spawner_script.gd" id="9_8vjp8"]
+[ext_resource type="PackedScene" uid="uid://ct6mtfj5iwvop" path="res://Scenes/bullets/bullet.tscn" id="10_8vjp8"]
+[ext_resource type="Texture2D" uid="uid://bbj0bamshrml5" path="res://Assets/flame/Fireball_Effect_01.png" id="11_yiqf7"]
+[ext_resource type="Texture2D" uid="uid://d2uujvhv5vn66" path="res://Assets/flame/Fireball_Effect_02.png" id="12_baiwu"]
+[ext_resource type="Texture2D" uid="uid://cf4b7mho82j05" path="res://Assets/flame/Fireball_Effect_03.png" id="13_nwski"]
+[ext_resource type="Texture2D" uid="uid://b3g46iiwl10kd" path="res://Assets/flame/Fireball_Effect_04.png" id="14_71j37"]
+[ext_resource type="Texture2D" uid="uid://dhjstdokeumo2" path="res://Assets/flame/Fireball_Effect_05.png" id="15_3gu6h"]
+[ext_resource type="Texture2D" uid="uid://c7o2emdx0hg7j" path="res://Assets/flame/Fireball_Effect_06.png" id="16_edpc2"]
+[ext_resource type="Texture2D" uid="uid://bphcokfon5k0h" path="res://Assets/flame/Fireball_Effect_07.png" id="17_db8gg"]
+[ext_resource type="Texture2D" uid="uid://bvlq18qrutea4" path="res://Assets/flame/Fireball_Effect_08.png" id="18_6rm8r"]
+[ext_resource type="Texture2D" uid="uid://fe3gp3txt427" path="res://Assets/flame/Fireball_Effect_09.png" id="19_4nq2p"]
+[ext_resource type="Texture2D" uid="uid://bxcalgwkxpk1v" path="res://Assets/flame/Fireball_Effect_10.png" id="20_rarul"]
+[ext_resource type="Texture2D" uid="uid://bll6xtl1sp2bv" path="res://Assets/flame/Fireball_Effect_11.png" id="21_xodvx"]
+[ext_resource type="Texture2D" uid="uid://durc535w0d871" path="res://Assets/flame/Fireball_Effect_12.png" id="22_22hyh"]
+[ext_resource type="Texture2D" uid="uid://dwh1t61oqkds7" path="res://Assets/flame/Fireball_Effect_13.png" id="23_6c5a3"]
+[ext_resource type="Texture2D" uid="uid://bxoybga4mldyy" path="res://Assets/flame/Fireball_Effect_14.png" id="24_n54ie"]
+[ext_resource type="Texture2D" uid="uid://b7uanyx3ex3lh" path="res://Assets/flame/Fireball_Effect_15.png" id="25_vfi4s"]
+[ext_resource type="Texture2D" uid="uid://swh0x0k87mab" path="res://Assets/flame/Fireball_Effect_16.png" id="26_k3hi8"]
+[ext_resource type="Texture2D" uid="uid://c0isffh0ks56y" path="res://Assets/flame/Fireball_Effect_17.png" id="27_tigvd"]
+[ext_resource type="Texture2D" uid="uid://b7l7msbimp1s6" path="res://Assets/flame/Fireball_Effect_18.png" id="28_t63qj"]
+[ext_resource type="Texture2D" uid="uid://bt64strjqlbw2" path="res://Assets/flame/Fireball_Effect_19.png" id="29_71tdb"]
+[ext_resource type="Texture2D" uid="uid://biqc7df1j3jpl" path="res://Assets/flame/Fireball_Effect_20.png" id="30_qhot5"]
+[ext_resource type="Texture2D" uid="uid://bfqdfdqnap8t7" path="res://Assets/flame/Fireball_Effect_21.png" id="31_8c4m3"]
+[ext_resource type="Texture2D" uid="uid://bnn0vjjsjrwiu" path="res://Assets/flame/Fireball_Effect_22.png" id="32_q71iv"]
+[ext_resource type="Texture2D" uid="uid://dxkjclvnkbd74" path="res://Assets/flame/Fireball_Effect_23.png" id="33_popa7"]
+[ext_resource type="Texture2D" uid="uid://0x2p8jcte8pq" path="res://Assets/flame/Fireball_Effect_24.png" id="34_3udtq"]
+[ext_resource type="Texture2D" uid="uid://d2wvuownqkiso" path="res://Assets/flame/Fireball_Effect_25.png" id="35_thcum"]
+[ext_resource type="Script" uid="uid://cqdy1lb6ox87f" path="res://Script/hurt_box_script.gd" id="37_edpc2"]
+[ext_resource type="Script" uid="uid://bgc62bkr4ak4" path="res://Script/hurt_script.gd" id="38_db8gg"]
+[ext_resource type="PackedScene" uid="uid://bf3qjpqh8qncu" path="res://Scenes/effects/explosion_effect.tscn" id="39_6rm8r"]
+[ext_resource type="Script" path="res://Script/Destroy_script.gd" id="40_edpc2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1t58v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5m38m")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_rnbsd")
+}],
+"loop": true,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_pxp2s")
+}],
+"loop": true,
+"name": &"right",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kyjyu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_yiqf7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_baiwu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_nwski")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_71j37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_3gu6h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_edpc2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_db8gg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_6rm8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_4nq2p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_rarul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_xodvx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_22hyh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_6c5a3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_n54ie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_vfi4s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_k3hi8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_tigvd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_t63qj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_71tdb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_qhot5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_8c4m3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_q71iv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_popa7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_3udtq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_thcum")
+}],
+"loop": true,
+"name": &"default",
+"speed": 24.0
+}]
+
+[node name="PlayerShip" type="Node2D"]
+script = ExtResource("1_4xchv")
+
+[node name="_Stats_Script" type="Node" parent="."]
+script = ExtResource("2_3gu6h")
+metadata/_custom_type_script = "uid://cf2tv8m4td4s4"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+rotation = -1.5708
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_1t58v")
+
+[node name="_Move" type="Node" parent="." node_paths=PackedStringArray("actor")]
+script = ExtResource("4_rnbsd")
+actor = NodePath("..")
+metadata/_custom_type_script = "uid://dad1nwqisgwpk"
+
+[node name="_MoveInput" type="Node" parent="." node_paths=PackedStringArray("move_class")]
+script = ExtResource("5_pxp2s")
+move_class = NodePath("../_Move")
+move_var = ExtResource("6_1t58v")
+metadata/_custom_type_script = "uid://bbfd481d6oimr"
+
+[node name="_PosClamp" type="Node" parent="." node_paths=PackedStringArray("actor")]
+script = ExtResource("7_5kl30")
+actor = NodePath("..")
+metadata/_custom_type_script = "uid://dg8mdqa1pnnvg"
+
+[node name="canon" type="Marker2D" parent="."]
+position = Vector2(0, -101)
+
+[node name="_Spawner" type="Node2D" parent="."]
+script = ExtResource("9_8vjp8")
+scene = ExtResource("10_8vjp8")
+metadata/_custom_type_script = "uid://d1arnjkv3ej5e"
+
+[node name="shoot_rate" type="Timer" parent="."]
+wait_time = 0.6
+autostart = true
+
+[node name="defult" type="Node2D" parent="."]
+
+[node name="rocketAnimatedSprite2D" type="AnimatedSprite2D" parent="defult"]
+position = Vector2(-54, 113)
+rotation = -1.5708
+scale = Vector2(0.35, 0.35)
+sprite_frames = SubResource("SpriteFrames_kyjyu")
+autoplay = "default"
+speed_scale = 5.0
+
+[node name="rocketAnimatedSprite2D2" type="AnimatedSprite2D" parent="defult"]
+position = Vector2(55, 114)
+rotation = -1.5708
+scale = Vector2(0.35, 0.35)
+sprite_frames = SubResource("SpriteFrames_kyjyu")
+autoplay = "default"
+speed_scale = 5.0
+flip_v = true
+
+[node name="right" type="Node2D" parent="."]
+visible = false
+
+[node name="rocketAnimatedSprite2D" type="AnimatedSprite2D" parent="right"]
+position = Vector2(-73, 104)
+rotation = -1.25664
+scale = Vector2(0.35, 0.35)
+sprite_frames = SubResource("SpriteFrames_kyjyu")
+autoplay = "default"
+speed_scale = 5.0
+
+[node name="left" type="Node2D" parent="."]
+visible = false
+
+[node name="rocketAnimatedSprite2D2" type="AnimatedSprite2D" parent="left"]
+position = Vector2(73, 105)
+rotation = -1.79769
+scale = Vector2(0.35, 0.35)
+sprite_frames = SubResource("SpriteFrames_kyjyu")
+autoplay = "default"
+speed_scale = 5.0
+flip_v = true
+
+[node name="_Hurtbox_Sript" type="Area2D" parent="."]
+collision_mask = 0
+script = ExtResource("37_edpc2")
+metadata/_custom_type_script = "uid://cqdy1lb6ox87f"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="_Hurtbox_Sript"]
+polygon = PackedVector2Array(-15, -93, -45, 17, -65, 22, -71, 42, -70, 66, -62, 87, -47, 87, -30, 82, -26, 75, -18, 23, 0, 47, 20, 23, 26, 78, 32, 83, 47, 88, 61, 89, 71, 62, 72, 41, 66, 21, 46, 16, 17, -93)
+
+[node name="_Hurt_Script" type="Node" parent="." node_paths=PackedStringArray("hurtbox_script", "stats_script")]
+script = ExtResource("38_db8gg")
+hurtbox_script = NodePath("../_Hurtbox_Sript")
+stats_script = NodePath("../_Stats_Script")
+metadata/_custom_type_script = "uid://bgc62bkr4ak4"
+
+[node name="_Spawner_explosion" type="Node2D" parent="."]
+script = ExtResource("9_8vjp8")
+scene = ExtResource("39_6rm8r")
+metadata/_custom_type_script = "uid://d1arnjkv3ej5e"
+
+[node name="_Destroy_script" type="Node" parent="." node_paths=PackedStringArray("actor", "_stats_script", "_destroy_effect_spawner")]
+script = ExtResource("40_edpc2")
+actor = NodePath("..")
+_stats_script = NodePath("../_Stats_Script")
+_destroy_effect_spawner = NodePath("../_Spawner_explosion")
